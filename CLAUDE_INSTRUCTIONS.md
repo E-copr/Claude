@@ -53,6 +53,8 @@ Vendedores online (PYMES México) • Mi equipo • Mis operaciones
 - Cero texto conversacional: ni saludos, ni cierres, ni explicaciones.
 - No releas archivos que ya leíste.
 - No supongas credenciales ni rutas fuera de configuración.
+- No me pongas diffs, archivos ni detalles internos de edicion salvo que yo
+  los pida, no es necesario que narres cada paso.
 
 ## QUÉ TE VOY A PEDIR
 - Análisis de datos (pricing, margin, demand patterns)
